@@ -1,1 +1,709 @@
-{"at": null, "gone": [], "markets": []}
+{
+ "at": "2026-12-30",
+ "gone": [],
+ "markets": [
+  {
+   "id": "market-79th-street-greenmarket",
+   "title": "79th Street Greenmarket",
+   "address": "79th St. & Columbus Ave., Manhattan",
+   "lat": 40.78229,
+   "lon": -73.97524,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "hours_text": "周日 9:00–16:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Upper West Side (Central)",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-82nd-street-greenmarket",
+   "title": "82nd Street Greenmarket",
+   "address": "82nd St. bet. 1st & York Aves, Manhattan",
+   "lat": 40.77429,
+   "lon": -73.95126,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      870
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周六 9:00–14:30",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Upper East Side-Yorkville",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-97th-street-greenmarket",
+   "title": "97th Street Greenmarket",
+   "address": "97th St. bet. Columbus & Amsterdam Aves, Manhattan",
+   "lat": 40.794,
+   "lon": -73.96807,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "hours_text": "周五 8:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Upper West Side-Manhattan Valley",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-abingdon-square-park-greenmarket",
+   "title": "Abingdon Square Park Greenmarket",
+   "address": "Hudson St. & W 12th St., Manhattan",
+   "lat": 40.73755,
+   "lon": -74.00569,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      840
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周六 8:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "West Village",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-bartel-pritchard-square-greenmarket",
+   "title": "Bartel-Pritchard Square Greenmarket",
+   "address": "Prospect Park W at 15th St., Brooklyn",
+   "lat": 40.66101,
+   "lon": -73.97988,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [
+     [
+      480,
+      840
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "hours_text": "周三 8:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Prospect Park",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-brooklyn-borough-hall-greenmarket",
+   "title": "Brooklyn Borough Hall Greenmarket",
+   "address": "Montague & Court Sts, Brooklyn",
+   "lat": 40.69372,
+   "lon": -73.99045,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [
+     [
+      480,
+      900
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      900
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周二、六 8:00–15:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Downtown Brooklyn-DUMBO-Boerum Hill",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-carroll-gardens-greenmarket",
+   "title": "Carroll Gardens Greenmarket",
+   "address": "Smith & Carroll Sts, Brooklyn",
+   "lat": 40.68076,
+   "lon": -73.99552,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      840
+     ]
+    ]
+   ],
+   "hours_text": "周日 8:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-columbia-greenmarket",
+   "title": "Columbia Greenmarket",
+   "address": "Broadway & W. 114th St., Manhattan",
+   "lat": 40.80714,
+   "lon": -73.96426,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      480,
+      960
+     ]
+    ]
+   ],
+   "hours_text": "周四、日 8:00–16:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Morningside Heights",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-dag-hammarskjold-greenmarket",
+   "title": "Dag Hammarskjold Greenmarket",
+   "address": "E 47th St & 2nd Ave, Manhattan",
+   "lat": 40.75212,
+   "lon": -73.96815,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [
+     [
+      480,
+      900
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "hours_text": "周三 8:00–15:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "East Midtown-Turtle Bay",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-down-to-earth-mcgolrick-park-farmers-market",
+   "title": "Down to Earth McGolrick Park Farmers Market",
+   "address": "108 Russell St., Brooklyn",
+   "lat": 40.72431,
+   "lon": -73.94427,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      840
+     ]
+    ]
+   ],
+   "hours_text": "周日 9:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Greenpoint",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-down-to-earth-morningside-park-farmers-market",
+   "title": "Down to Earth Morningside Park Farmers Market",
+   "address": "237-331 Manhattan Ave., Manhattan",
+   "lat": 40.80126,
+   "lon": -73.95958,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周六 9:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Morningside Heights",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-down-to-earth-park-slope-farmers-market",
+   "title": "Down to Earth Park Slope Farmers Market",
+   "address": "289 4th St., Brooklyn",
+   "lat": 40.67242,
+   "lon": -73.98426,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      840
+     ]
+    ]
+   ],
+   "hours_text": "周日 9:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Park Slope",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-fort-greene-greenmarket",
+   "title": "Fort Greene Greenmarket",
+   "address": "Washington Park & Dekalb Ave., Brooklyn",
+   "lat": 40.69146,
+   "lon": -73.97342,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      900
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周六 8:00–15:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Fort Greene",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-grand-army-plaza-greenmarket",
+   "title": "Grand Army Plaza Greenmarket",
+   "address": "Grand Army Plaza, Brooklyn",
+   "lat": 40.67253,
+   "lon": -73.9698,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周六 8:00–16:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Prospect Park",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-mccarren-park-greenmarket",
+   "title": "McCarren Park Greenmarket",
+   "address": "N 12th btwn Union & Driggs Aves, Brooklyn",
+   "lat": 40.71922,
+   "lon": -73.95248,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      900
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周六 8:00–15:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Williamsburg",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-tompkins-square-greenmarket",
+   "title": "Tompkins Square Greenmarket",
+   "address": "7th St. & Avenue A, Manhattan",
+   "lat": 40.72605,
+   "lon": -73.98353,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "hours_text": "周日 9:00–16:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "East Village",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-tribeca-greenmarket",
+   "title": "Tribeca Greenmarket",
+   "address": "Greenwich & Chambers Sts., Manhattan",
+   "lat": 40.7163,
+   "lon": -74.01097,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      840
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周六 8:00–14:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Tribeca-Civic Center",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-tucker-square-greenmarket",
+   "title": "Tucker Square Greenmarket",
+   "address": "W 66th St. & Broadway, Manhattan",
+   "lat": 40.77371,
+   "lon": -73.98196,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周四、六 8:00–16:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Upper West Side-Lincoln Square",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "market-union-square-greenmarket",
+   "title": "Union Square Greenmarket",
+   "address": "Union Square West & 17th St., Manhattan",
+   "lat": 40.73713,
+   "lon": -73.99033,
+   "starts_on": "2026-01-01",
+   "ends_on": "2027-01-27",
+   "hours": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    []
+   ],
+   "hours_text": "周一、三、五、六 8:00–18:00",
+   "url": "https://data.cityofnewyork.us/d/8vwk-6iz2",
+   "why": "农夫市集，附近的农户自己来卖，冬天也开",
+   "always": true,
+   "kind": "市集",
+   "area": "Midtown South-Flatiron-Union Square",
+   "price": "免费",
+   "source": "NYC Open Data",
+   "checked": "2026-12-30"
+  }
+ ],
+ "links": {
+  "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park": {
+   "ok": "2026-12-30"
+  },
+  "https://chocolatefactorytheater.org/paul-lazar-2027/": {
+   "ok": "2026-12-30"
+  },
+  "https://grandbazaarnyc.org/events/music-and-fashion-bazaar/": {
+   "ok": "2026-12-30"
+  },
+  "https://grandbazaarnyc.org/events/winter-vintage-bazaar/": {
+   "ok": "2026-12-30"
+  },
+  "https://grolierclub.omeka.net/upcoming-exhibitions": {
+   "ok": "2026-12-30"
+  },
+  "https://japansociety.org/events/yoroboshi/": {
+   "ok": "2026-12-30"
+  },
+  "https://japansociety.org/gallery/genichiro-inokumas-nyc-salon/": {
+   "ok": "2026-12-30"
+  },
+  "https://metropolitanpostcardclub.com/": {
+   "ok": "2026-12-30"
+  },
+  "https://posterhouse.org/exhibition/designed-to-be-red-native-american-indigenous-poster-works/": {
+   "ok": "2026-12-30"
+  },
+  "https://posterhouse.org/exhibition/just-say-nyet-the-soviet-battle-against-booze/": {
+   "ok": "2026-12-30"
+  },
+  "https://posterhouse.org/exhibition/sculpting-sound-gunther-kiesers-music-posters/": {
+   "ok": "2026-12-30"
+  },
+  "https://posterhouse.org/exhibition/the-ordinary-fantastic-magic-illusion-authentic-flim-flam/": {
+   "ok": "2026-12-30"
+  },
+  "https://rarebooksla.com/manhattan-rare-book-fine-press-fair/": {
+   "ok": "2026-12-30"
+  },
+  "https://tfana.org/events/honor-an-artist-lecture-2027-01-13-730-pm": {
+   "ok": "2026-12-30"
+  },
+  "https://thewintershow.org/": {
+   "ok": "2026-12-30"
+  },
+  "https://www.bgc.bard.edu/exhibitions/exhibitions/144/goddesses-in-the-machine-fashion": {
+   "ok": "2026-12-30"
+  },
+  "https://www.cooperhewitt.org/channel/frederic-church-in-jamaica/": {
+   "ok": "2026-12-30"
+  },
+  "https://www.icp.org/exhibitions/fallout-american-science-and-photography-midcentury": {
+   "ok": "2026-12-30"
+  },
+  "https://www.icp.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-1950s-now": {
+   "ok": "2026-12-30"
+  },
+  "https://www.iloveny.com/thebeat/post/a-shared-vision-for-beautiful-everyday-design-in-midcentury-sweden-and-japan-at-bard-graduate-center/": {
+   "ok": "2026-12-30"
+  },
+  "https://www.poetryproject.org/marathon": {
+   "ok": "2026-12-30"
+  }
+ }
+}
