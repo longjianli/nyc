@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>找不到这一页 · 纽约漫游</title>
+  <style>
+    body{background:#faf8f5;color:#1c1b19;font:17px/1.7 "PingFang SC",system-ui,sans-serif;margin:15vh auto;padding:24px;max-width:36em}
+    h1{font-family:"Songti SC",Georgia,serif}
+    a{display:inline-block;color:#94492f;padding:10px 0}
+    footer{margin-top:4em;font-size:14px}
+    @media(prefers-color-scheme:dark){body{background:#141413;color:#ece8e0}a{color:#dda58c}}
+  </style>
+</head>
+<body>
+  <main><small>纽约漫游 · 404</small><h1>找不到这一页</h1>
+    <p>链接可能已经失效。</p><a id="home" href="./">回首页看看</a></main>
+  <footer>地图数据来自 <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者和纽约市开放数据<span></span></footer>
+  <script>
+    // Pages 会在原来的多层地址上显示这个文件。
+    const home=document.getElementById("home");
+    const parents=location.pathname.split("/").slice(2,-1);
+    home.href="../".repeat(parents.length) || "./";
+    fetch(new URL("data/index.json",home.href)).then(r=>r.json()).then(({updated})=>{
+      if (updated) document.querySelector("footer span").textContent=" · 更新到 "+updated;
+    }).catch(()=>{});
+  </script>
+</body>
+</html>

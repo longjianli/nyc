@@ -1,0 +1,49 @@
+# 每周核对活动的出处网页还在不在，补上农夫市集和街头集市，写进 weekly.json。
+# 由 ./nyc publish 放进来，每次更新网站都会换成最新的，在这里改了不算。只用仓库自带的权限，没有密钥。
+name: 每周核对活动
+on:
+  schedule:
+    - cron: "43 9 * * 2"          # UTC，纽约星期二清早
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/nyc/**", ".github/workflows/weekly.yml"]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: weekly
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: 取下网站
+        run: |
+          gh auth setup-git
+          git clone -q --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" site
+      - name: 核对
+        run: python3 -I site/.github/nyc/weekly.py site "$RUNNER_TEMP/weekly.json"
+      - name: 提交
+        run: |
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 网站可能正好也在更新：每次都从最新的一份开始，只换 weekly.json 这一个文件
+          for n in 1 2 3 4 5; do
+            if git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD; then
+              cp "$RUNNER_TEMP/weekly.json" weekly.json
+              git add weekly.json
+              if git diff --cached --quiet; then exit 0; fi
+              git commit -q -m "每周核对活动"
+              if git push -q origin HEAD:main; then exit 0; fi
+            fi
+            sleep $((n * 10))
+          done
+          exit 1
+      - name: 请 Pages 重新发布
+        run: |
+          # 用自带权限推的提交，Pages 不会自己重建，要说一声。没说成也不要紧，下一次更新网站会带上
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true

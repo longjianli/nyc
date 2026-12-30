@@ -1,0 +1,210 @@
+{
+ "updated": "2026-12-29",
+ "front": [
+  {
+   "file": "404.html",
+   "v": "837b020978"
+  },
+  {
+   "file": "app.mjs",
+   "v": "b6795512c2"
+  },
+  {
+   "file": "app.webmanifest",
+   "v": "b8599298bf"
+  },
+  {
+   "file": "basemap.json",
+   "v": "e49242f95c"
+  },
+  {
+   "file": "basemap.mjs",
+   "v": "a46bc4e7bb"
+  },
+  {
+   "file": "data.mjs",
+   "v": "7b2708044d"
+  },
+  {
+   "file": "icon-180.png",
+   "v": "53ad9239b5"
+  },
+  {
+   "file": "icon-192.png",
+   "v": "6ca44a8f2d"
+  },
+  {
+   "file": "icon-512.png",
+   "v": "aab583cbac"
+  },
+  {
+   "file": "index.html",
+   "v": "78f5d725fd"
+  },
+  {
+   "file": "itinerary.mjs",
+   "v": "679703c143"
+  },
+  {
+   "file": "journal.mjs",
+   "v": "a9a4c6128a"
+  },
+  {
+   "file": "map.mjs",
+   "v": "9c465e77d2"
+  },
+  {
+   "file": "night.mjs",
+   "v": "f1306b7b07"
+  },
+  {
+   "file": "notebook.mjs",
+   "v": "07c872e26b"
+  },
+  {
+   "file": "pages.mjs",
+   "v": "dfcbab5e73"
+  },
+  {
+   "file": "plan.mjs",
+   "v": "ccc4670f7d"
+  },
+  {
+   "file": "robots.txt",
+   "v": "63657cbb7d"
+  },
+  {
+   "file": "style.css",
+   "v": "5222ec68b8"
+  },
+  {
+   "file": "subway.json",
+   "v": "301ceee768"
+  },
+  {
+   "file": "sw.js",
+   "v": "25a193ec41"
+  },
+  {
+   "file": "tripmap.mjs",
+   "v": "439a879d79"
+  },
+  {
+   "file": "walks.mjs",
+   "v": "88541e2388"
+  },
+  {
+   "file": "weekly.json",
+   "v": "0bdb6a5c95"
+  }
+ ],
+ "shops": 204,
+ "by_layer": {
+  "shop": 86,
+  "culture": 40,
+  "coffee": 6,
+  "food": 44,
+  "town": 28
+ },
+ "files": {
+  "shops": [
+   {
+    "file": "shops-shop.json",
+    "layer": "shop",
+    "n": 86,
+    "v": "64628f8dcf"
+   },
+   {
+    "file": "shops-culture.json",
+    "layer": "culture",
+    "n": 40,
+    "v": "7608680120"
+   },
+   {
+    "file": "shops-coffee.json",
+    "layer": "coffee",
+    "n": 6,
+    "v": "6203ac5688"
+   },
+   {
+    "file": "shops-food.json",
+    "layer": "food",
+    "n": 44,
+    "v": "d5f15415ae"
+   },
+   {
+    "file": "shops-town.json",
+    "layer": "town",
+    "n": 28,
+    "v": "ba96aa8e16"
+   }
+  ],
+  "cards": [
+   {
+    "file": "cards-shop.json",
+    "layer": "shop",
+    "n": 86,
+    "v": "178d1d8011"
+   },
+   {
+    "file": "cards-culture.json",
+    "layer": "culture",
+    "n": 40,
+    "v": "1231357e60"
+   },
+   {
+    "file": "cards-coffee.json",
+    "layer": "coffee",
+    "n": 6,
+    "v": "e411874f60"
+   },
+   {
+    "file": "cards-food.json",
+    "layer": "food",
+    "n": 44,
+    "v": "5d741398b8"
+   },
+   {
+    "file": "cards-town.json",
+    "layer": "town",
+    "n": 28,
+    "v": "50e6b89745"
+   }
+  ],
+  "areas": [
+   {
+    "file": "areas.json",
+    "n": 45,
+    "v": "b43bcc6a82"
+   }
+  ],
+  "events": [
+   {
+    "file": "events.json",
+    "n": 22,
+    "v": "e6ac59a5d9"
+   }
+  ],
+  "micro": [
+   {
+    "file": "micro.json",
+    "n": 8,
+    "v": "7b5d44269c"
+   }
+  ],
+  "routes": [
+   {
+    "file": "routes.json",
+    "n": 4,
+    "v": "4a68a85bbc"
+   }
+  ],
+  "towns": [
+   {
+    "file": "towns.json",
+    "n": 10,
+    "v": "a701351b4b"
+   }
+  ]
+ }
+}
